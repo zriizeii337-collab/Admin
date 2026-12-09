@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "720950886601",
+    "project_id": "zvorrsspy",
+    "storage_bucket": "zvorrsspy.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:720950886601:android:ef1873c6f1602098770d18",
+        "android_client_info": {
+          "package_name": "com.zvorrs.korban"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_Jo-tetavnGPSMpwCDwu-ouVkakBLWC0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
