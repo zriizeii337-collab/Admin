@@ -7,6 +7,25 @@
   "client": [
     {
       "client_info": {
+        "mobilesdk_app_id": "1:720950886601:android:b3c4730628e57157770d18",
+        "android_client_info": {
+          "package_name": "com.zvorrs.admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB_Jo-tetavnGPSMpwCDwu-ouVkakBLWC0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
         "mobilesdk_app_id": "1:720950886601:android:ef1873c6f1602098770d18",
         "android_client_info": {
           "package_name": "com.zvorrs.korban"
